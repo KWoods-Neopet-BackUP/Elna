@@ -1,0 +1,359 @@
+<style>
+.sf {
+	display: none;
+}
+table {
+	background-color: transparent;
+}
+table a img {
+	display: none;
+}
+body {
+	background: url("http://files.catbox.moe/ojcri1.png") fixed;
+}
+#nav {
+	top: 0;
+	left: 0;
+	width: 100%;
+	border: none;
+	padding: 10px;
+	text-align: center;
+	z-index: 9999 !important;
+	background-color: #a61311;
+	border-bottom: 1px solid #a61311;
+}
+#nav a {
+	font: 11px georgia;
+	letter-spacing: 1px;
+	padding-left: 10px;
+	padding-right: 10px;
+	margin: 20px;
+	color: #fffcd9 !important;
+}
+#nav a:hover {
+	color: #a61311 !important;
+}
+.highlight-word {
+	color: #E02000;
+}
+.page-intro {
+	margin: 15% auto 15% auto;
+}
+b {
+	color: #db6a23 !important;
+}
+i {
+	color: #986b75;
+	font: 10pt georgia;
+	font-style: italic;
+	line-height: 15.5pt;
+	letter-spacing: 0.5px;
+}
+a {
+	color: #c28794;
+	text-decoration: none;
+}
+a:hover {
+	color: #fffcd9 !important;
+}
+h1 {
+	color: #fffcd9;
+	font: 20pt georgia;
+	letter-spacing: 5px;
+	text-align: center;
+}
+h2 {
+	color: #db6a23;
+	font: 32pt georgia;
+	letter-spacing: 5px;
+	text-align: center;
+	margin-top: 10px;
+}
+h3 {
+	color: #db6a23;
+	font: 12pt georgia;
+	letter-spacing: 2px;
+	text-align: center;
+	font-style: italic;
+	margin-top: -40px;
+	margin-bottom: 30px;
+}
+h4 {
+	width: 97%;
+	padding: 10px;
+	text-align: left;
+	text-indent: 20px;
+	color: #fffcd9;
+	font: 12pt georgia;
+	letter-spacing: 2px;
+	background-color: #db6a23;
+}
+.content-box {
+	width: 770px;
+	margin: 40px;
+	text-align: left;
+	font: 9pt verdana;
+	color: #636363;
+	line-height: 15.5pt;
+	padding: 40px 50px;
+	border: 10px solid #a61311;
+	background: #fffcd9;
+}
+.clear {
+	width: 100%;
+	overflow: auto;
+}
+.likes {
+	float: left;
+	width: 43%;
+	padding: 20px;
+	margin-top: 10px;
+	margin-right: 2%;
+	border: 1px solid #fffcd9;
+	background: #FFD98F;
+}
+.dislikes {
+	float: left;
+	width: 43%;
+	padding: 20px;
+	margin-top: 10px;
+	border: 1px solid #fffcd9;
+	background: #FFD98F;
+}
+.pet-container {
+	float: left;
+	margin-left: 20px;
+}
+.pet-blurb {
+	float: left;
+	width: 510px;
+	text-align: left;
+	margin-bottom: 20px;
+	margin-left: 20px;
+}
+.writing-container {
+	width: 94%;
+	height: 200px;
+	padding: 0px 20px 20px 10px;
+	border: none;
+	background: none;
+	overflow: hidden;
+}
+.writing-hidden {
+	width: 100%;
+	height: 100%;
+	padding-right: 48px;
+	overflow: auto;
+}
+ul.art-hover {
+	padding: 0px;
+	border: 0px;
+	list-style: none;
+	margin: 0 0 0 -2px;
+	display: inline-block;
+}
+ul.art-hover li {
+	border: 0px;
+	width: 95px;
+	display: inline-block;
+}
+ul.art-hover img {
+	padding: 2px;
+	border: 1px #878da0 solid;
+}
+ul.art-hover span {
+	z-index: 1;
+	display: none;
+	padding: 10px;
+	width: 320px;
+	border: 1px #d8a8b2 solid;
+	background-color: #f5e6eb;
+	margin: -50px 0px 0px 30px;
+}
+ul.art-hover li span img {
+	border: 0px;
+	display: block;
+	margin: 5px auto;
+}
+ul.art-hover li:hover span {
+	display: block;
+}
+img.icon {
+	height: 95px;
+	width: 95px;
+}
+img.zoom {
+	width: 300px;
+}
+</style><div id="nav" style="position: fixed;">
+<a href="#intro">intro</a>
+<a href="#personality">personality</a>
+<a href="#relationships">relationships</a>
+<a href="#writing">writing</a>
+<a href="#artwork">artwork</a>
+<a href="#goodbye">goodbye</a>
+</div>
+<center>
+
+
+<h1 style="margin: 8% auto 8% auto;">
+<img src="http://files.catbox.moe/dutxg9.png"><br>
+What would you give to put all of your suffering behind you?
+<br>What if all that it took was a little bit of <span class="highlight-word">blind</span> faith?
+
+</h1>
+
+
+<a name="intro"></a>
+<div class="content-box">
+<h2>Elna Deluz</h2>
+<h3></h3>
+
+<center>
+<i>Luminary Apostle
+<br>Chosen of Soleil</i>
+<br><br><b><img src="http://files.catbox.moe/385bzq.png"></b>
+</center>
+<img style="float: left; margin-right: 20px;" src="http://files.catbox.moe/ks6ynf.png"><br>
+<p>
+<b>Race ✦</b> Tiefling, unknown ancestry
+<br><b>Gender ✦</b> Female (She/Her)
+<br><b>Age ✦</b> 21
+<br><b>Height ✦</b> 4"11
+<br><b>Skin Colour ✦</b> Pastel yellow
+<br><b>Hair Colour ✦</b> White fading to light peach
+<br><b> Eye Colour ✦</b> Seafoam green
+</p>
+
+<p>
+<b>Class ✦</b> Light Cleric
+<br><b>Background ✦</b> Spectator of Soleil
+<br><b>Alignment ✦</b> Neutral Evil
+</p>
+
+<p>
+<b>Armour Class ✦</b> 15
+<br><b>Movement Speed ✦</b> 30 Feet
+<br><b>Initiative ✦</b> +2
+<br><b>Resistances ✦</b> Fire, Cold, Poison
+<br><b>Languages Known ✦</b> Common, Infernal, Abyssal, Solvane
+</p>
+
+<p>
+<b>PROFILE ✦</b> Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it.
+
+</p><p></p><div class="likes">
+<center><b>✦ FEATS</b>
+<p><b>Sk.illed</b>
+<br><i>You gain proficiency in any combination of three sk.ills or tools of your choice:<br>✦ Deception<br> ✦ Sleight of Hand<br> ✦ Stealth</i>
+</p><p><b>Sk.ill Expert</b>
+<br><i>You gain proficiency in a sk.ill. You also gain expertise in a sk.ill which you are already proficient in: <br> ✦ Persuasion<br> ✦ Persuasion Expertise</i>
+</p><p><b>Infernal Constitution</b>
+<br><i>Increase your CON score by 1. You have resistance to cold damage and poison damage, and you have advantage on saving throws against being poisoned.</i>
+</p><p><b>Soleils' Favour</b>
+<br><i>You can view the world normally during the height of danger; you no longer have disadvantage on ranged attack rolls while in combat.</i>
+
+</p></center></div>
+
+<div class="dislikes">
+<center><b>PROFINCIENCIES ✦</b>
+<p><b>Armour</b>
+<br><i>✦ Light Armour<br>✦ Medium Armour<br>✦ Shields</i>
+</p><p><b>Weapons</b>
+<br><i>✦ Simple Weapons</i>
+</p><p><b>Tools</b>
+<br><i>✦ Pan Flute</i>
+</p><p><b>Sk.ills</b>
+<br><i>✦ Deception<br>✦ History<br>✦ Insight<br>✦ Intimidation<br>✦ Persuasion<br>✦ Religion<br>✦ Sleight of Hand<br>✦ Stealth</i>
+</p><p><b>Saving Throws</b>
+<br><i>✦Wisdom Saving Throws<br>✦ Charisma Saving Throws</i>
+</p></center></div>
+
+<div class="clear"></div>
+</div>
+
+<h1>✦</h1>
+
+<a name="personality"></a>
+<div class="content-box">
+<h2>PERSONALITY</h2><h3>let's dive deeper! or more rambling idk</h3>
+
+<h4>History</h4>
+<b>HISTORY ✦</b> Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it.
+
+<h4>Motivation</h4>
+<b>MOTIVATION ✦</b> Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it.
+</div>
+
+<h1>✦</h1>
+
+<a name="relationships"></a>
+<div class="content-box">
+<h2>RELATIONSHIPS</h2><h3>your lovers, friends, enemies, family, etc</h3>
+
+<div class="clear" style="margin-top: 40px;">
+<div class="pet-container">
+<img style="height: 200px; width: 200px;" src="http://pets.neopets.com/cpn/Washi/1/4.png"></div>
+<div class="pet-blurb">
+<b>PET NAME HERE</b>
+<br><b>RELATIONSHIP</b>
+<p>Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it. Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it. 
+</p></div></div>
+
+<div class="clear">
+<div class="pet-container">
+<img style="height: 200px; width: 200px;" src="http://pets.neopets.com/cpn/Washi/1/4.png"></div>
+<div class="pet-blurb">
+<b>PET NAME HERE</b>
+<br><b>RELATIONSHIP</b>
+<p>Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it. Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it. 
+</p></div></div>
+</div>
+
+<h1>✦</h1>
+
+<a name="writing"></a>
+<div class="content-box">
+<h2>WRITING</h2><h3>your story can go here yay</h3>
+
+<h4>Chapter 1</h4>
+<div class="writing-container">
+<div class="writing-hidden">
+Some cool story stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it. Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it.
+<p>Some cool story stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it. Some more cool biography stuff can go here! Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it.
+</p></div></div>
+</div>
+
+<h1>✦</h1>
+
+<a name="artwork"></a>
+<div class="content-box">
+<h2>ARTWORK</h2><h3>your character's art goes here</h3>
+
+<center><ul class="art-hover" style="width: 100%;"><li style="margin-right: 4%;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover1.png" class="icon"><span style="position: absolute;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover1.png" class="zoom">Credit goes here! Replace the img link with your art URL!</span>
+</li>
+<li style="margin-right: 4%;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover2.png" class="icon"><span style="position: absolute;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover2.png" class="zoom">Credit goes here! Replace the img link with your art URL!</span>
+</li>
+<li style="margin-right: 4%;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover3.png" class="icon"><span style="position: absolute;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover3.png" class="zoom">Credit goes here! Replace the img link with your art URL!</span>
+</li>
+<li style="margin-right: 4%;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover1.png" class="icon"><span style="position: absolute;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover1.png" class="zoom">Credit goes here! Replace the img link with your art URL!</span>
+</li>
+<li style="margin-right: 4%;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover2.png" class="icon"><span style="position: absolute;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover2.png" class="zoom">Credit goes here! Replace the img link with your art URL!</span>
+</li>
+<li><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover3.png" class="icon"><span style="position: absolute;"><img src="http://file.garden/aJlEmbSNKGQlwxYr/Washi/ArtHover3.png" class="zoom">Credit goes here! Replace the img link with your art URL!</span>
+</li></ul></center>
+</div>
+
+<h1>✦</h1>
+
+<a name="goodbye"></a>
+<div class="content-box">
+<h2>GOODBYE</h2><h3>some kind of outro here</h3>
+
+I don't know what to put here! You can put link back buttons, or talk about what inspired you about your character, or how you acquired the pet, or something like that. Totally not biased again because I love reading those sections too. :)
+
+<center>
+<p>
+Base layout @ <a href="/~Washi">WASHI</a>
+</p></center>
+</div></center>
